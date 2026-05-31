@@ -1,0 +1,123 @@
+* {
+    list-style: none;
+}
+
+/* Повне скидання зовнішніх та внутрішніх відступів */
+p {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Корисний бонус для правильного розрахунку розмірів */
+}
+
+.header-navigation {
+    display: flex;
+    gap: 455px;
+    /* justify-content: center;
+    align-content: center; */
+}
+
+.header-navigation-logo {
+    padding: 0 0 0 90px;
+}
+
+.header-navigation-link {
+    gap: 94px;
+    display: flex;
+    padding: 10px;
+}
+
+.img-header {
+    padding-left: 90;
+}
+
+.main-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    gap: 67px;
+}
+
+.color-button {
+    background-color: #FA4A0C;
+    color: white;
+    border: 0px;
+}
+
+.color-button2 {
+    background-color: transparent;
+}
+
+.main-second-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.main-second-section-second-div {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-second-section-first-li {
+    display: flex;
+    flex-direction: row;
+}
+
+.col {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-second-section-ul-row {
+    display: flex;
+    flex-direction: row;
+    gap: 287px;
+    align-items: center;
+}
+
+.main-second-section-ul-row-reverse {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 287px;
+    align-items: center;
+}
+
+.main-section-h3-color {
+    color: #252b42;
+}
+
+.main-section-p-color {
+    color: #FA4A0C;
+    font-weight: bold;
+}
+
+.main-section-p2-color {
+    color: #737373;
+}
+
+.section-p-gap{
+    margin: 0 0 49px 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    gap: 835.5px;
+    align-content: center;
+}
+
+/* .footer {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer1 {
+    margin: 0 115px ;
+} */
